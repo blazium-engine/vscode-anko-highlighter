@@ -25,7 +25,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          repository: blazium-engine/vscode-anko-highlighter
+          repository: blazium-games/vscode-anko-highlighter
           ref: master
           fetch-depth: 2
 
@@ -37,7 +37,7 @@ jobs:
         id: new_version
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          GITHUB_OWNER: blazium-engine
+          GITHUB_OWNER: blazium-games
           GITHUB_REPO: vscode-anko-highlighter
           BASE_BRANCH: 0acc2206c2a57f104d3295ec4e5b5ce7b7d9d4dd
           CURRENT_BRANCH: ${{ steps.get_sha.outputs.sha }}
